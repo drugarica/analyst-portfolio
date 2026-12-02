@@ -26,6 +26,7 @@
 - Предложены направления дальнейшего исследования и проверки бизнес-гипотез.
 
 **Инструменты:** 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -49,6 +50,7 @@
 **Результаты:** реализован комплекс аналитических решений для исследования пользовательского поведения, оценки продуктовых изменений и автоматизации регулярных аналитических процессов.
 
 **Инструменты:** 
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
 ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black)
@@ -86,7 +88,7 @@
 
 
 
-### Contact
+### Способы связи со мной
 
 - Telegram: https://t.me/vrhaena
 - Email: elena.bocharova99@gmail.com
